@@ -1,0 +1,339 @@
+* {
+  margin: 0;
+  font-family: Arial;
+}
+.box-image {
+  background-image: url('/Zomato.jpg');
+  background-size: contain;
+  height: 475px;
+  border-bottom-right-radius: 50px;
+  border-bottom-left-radius: 50px;
+}
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 20px 0px 20px;
+}
+.nav-location {
+  display: flex;
+  gap: 3px;
+}
+.location-text {
+  display: flex;
+  flex-direction: column;
+}
+p {
+  font-size: 30px;
+}
+.user-id {
+  display: flex;
+  gap: 20px;
+}
+.user-id i {
+  font-size: 30px;
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.search-bar {
+  display: flex;
+}
+.search-container {
+  width: 80%;
+  margin-top: 25px;
+  margin-left: 45px;
+  position: relative;
+}
+.search-input {
+  height: 80px;
+  width: 75%;
+  border-radius: 25px;
+  font-size: 50px;
+  padding-left: 110px;
+  padding-right: 85px;
+}
+.search-container .fa-magnifying-glass {
+  font-size: 45px;
+  color: forestgreen;
+  position: absolute;
+  transform: translateY(-50%);
+  left: 20px;
+  top: 50%;
+}
+.search-container .fa-microphone {
+  font-size: 45px;
+  color: forestgreen;
+  position: absolute;
+  transform: translateY(-50%);
+  right: 35px;
+  top: 50%;
+}
+.mode {
+  margin-top: 30px;
+  margin-left: 50px;
+}
+.opitions {
+  display: flex;
+  justify-content: space-evenly;
+  font-size: 28px;
+  margin-top: 50px;
+}
+.equalizer {
+  height: 25px;
+  padding-right: 10px;
+}
+.angle_down {
+  height: 20px;
+  padding-left: 10px;
+}
+.filters {
+  height: 60px;
+  width: 180px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 1px 1px 5px 3px rgba(0, 0, 0, .1), -1px -1px 5px 3px rgba(0, 0, 0, .1);
+}
+.rate {
+  height: 60px;
+  width: 180px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 1px 1px 5px 3px rgba(0, 0, 0, .1), -1px -1px 5px 3px rgba(0, 0, 0, .1);
+}
+.time {
+  height: 60px;
+  width: 200px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 1px 1px 5px 3px rgba(0, 0, 0, .1), -1px -1px 5px 3px rgba(0, 0, 0, .1);
+}
+.offers {
+  height: 60px;
+  width: 180px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 1px 1px 5px 3px rgba(0, 0, 0, .1), -1px -1px 5px 3px rgba(0, 0, 0, .1);
+}
+.explore {
+  margin-top: 60px;
+  margin-left: 40px;
+}
+i {
+  font-size: 35px;
+}
+.box {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 55px;
+}
+.tag-image {
+  background-image: url('/tag.jpg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  height: 260px;
+  width: 220px;
+  border-radius: 20px;
+  box-shadow: 1px 1px 5px 3px rgba(0, 0, 0, .1), -1px -1px 5px 3px rgba(0, 0, 0, .1);
+  font-size: 45px;
+  padding-bottom: 15px;
+}
+.train-image {
+  background-image: url('/Train.png');
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  text-align: center;
+  height: 260px;
+  width: 220px;
+  border-radius: 20px;
+  box-shadow: 1px 1px 5px 3px rgba(0, 0, 0, .1), -1px -1px 5px 3px rgba(0, 0, 0, .1);
+  font-size: 45px;
+  padding-bottom: 15px;
+}
+.gift-image {
+  background-image: url('/Gift Card.jpg');
+  background-size: contain;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  height: 260px;
+  width: 220px;
+  border-radius: 20px;
+  box-shadow: 1px 1px 5px 3px rgba(0, 0, 0, .1), -1px -1px 5px 3px rgba(0, 0, 0, .1);
+  font-size: 45px;
+  padding-bottom: 15px;
+}
+.box p {
+  font-size: 3vh;
+}
+.exclusive {
+  margin-top: 60px;
+  margin-left: 40px;
+}
+.district {
+  background-image: url('/District.jpg');
+  background-size: cover;
+  height: 15vh;
+  width: 80%;
+  margin-top: 50px;
+  margin-left: 80px;
+  border-radius: 45px;
+  color: white;
+  padding-left: 20px;
+  padding-top: 10px;
+  box-shadow: 0 3px 2px 2px rgba(0, 0, 0, .2);
+  line-height: 40px;
+}
+.district h3 {
+  padding-top: 5px;
+}
+button {
+  margin-top: 45px;
+  height: 70px;
+  width: 190px;
+  border-radius: 20px;
+  color: black;
+  background-color: white;
+  font-size: 35px;
+}
+.restaurants {
+  margin-top: 60px;
+  margin-left: 40px;
+}
+.list {
+  height: 750px;
+  width: 88%;
+  background-color: white;
+  border-radius: 30px;
+  margin-top: 25px;
+  margin-left: 55px;
+  box-shadow: 0 5px 4px 3px rgba(0, 0, 0, .1);
+}
+.pizza-images {
+  background-size: cover;
+  height: 500px;
+  border-top-right-radius: 30px;
+  border-top-left-radius: 30px;
+}
+.pizza-image {
+  background-size: cover;
+  height: 600px;
+  border-top-right-radius: 30px;
+  border-top-left-radius: 30px;
+}
+.name {
+  font-size: 1.5vh;
+  margin-left: 15px;
+}
+.timer {
+  color: #505054;
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+  margin-left: 15px;
+}
+.discount {
+  margin-top: 10px;
+  margin-left: 20px;
+  display: flex;
+}
+.discount i {
+  font-size: 25px;
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+  background-color: #e8c410;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.discount p {
+  padding-left: 10px;
+  Color: #e8c410;
+}
+.percentage {
+  background-size: contain;
+  background-repeat: no-repeat;
+  margin-left: 15px;
+}
+.percentage p {
+  color: #505051;
+  padding-left: 40px;
+}
+hr {
+  border-style: dashed;
+  margin-top: 20px;
+}
+.charges {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  width: 350px;
+  border-radius: 25px;
+  background-color: #CFE5E8;
+  margin-top: 15px;
+  margin-left: 15px;
+}
+.charges i {
+  color: green;
+}
+.charges p {
+  color: #7D7F82;
+}
+.lower-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 120px;
+  width: 90%;
+  border-bottom-left-radius: 35px;
+  border-bottom-right-radius: 35px;
+  margin: 50px 50px 20px 50px;
+  box-shadow: 0 0px 1px 0px black;
+  position: sticky;
+}
+.delivery {
+  display: flex;
+  font-size: 40px;
+  color: green;
+  margin-left: 25px;
+}
+.delivery i {
+  font-size: 60px;
+  
+}
+.dining {
+  display: flex;
+  font-size: 40px;
+  color: #7D7F82;
+}
+.dining i {
+  font-size: 60px;
+}
+.ads {
+  background-image: url('/Blinkit-Success-Story-StartupTalky.jpg');
+  background-size: contain;
+  height: 70px;
+  width: 180px;
+  margin-right: 30px;
+  border-radius: 15px;
+}
