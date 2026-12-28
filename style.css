@@ -3,7 +3,7 @@
   font-family: Arial;
 }
 .box-image {
-  background-image: url('./Zomato.jpg');
+  background-image: url('Zomato.jpg');
   background-size: contain;
   height: 475px;
   border-bottom-right-radius: 50px;
@@ -139,7 +139,7 @@ i {
   margin-top: 55px;
 }
 .tag-image {
-  background-image: url('./tag.jpg');
+  background-image: url('tag.jpg');
   background-size: contain;
   background-repeat: no-repeat;
   display: flex;
@@ -153,7 +153,7 @@ i {
   padding-bottom: 15px;
 }
 .train-image {
-  background-image: url('./Train.png');
+  background-image: url('Train.png');
   background-size: contain;
   background-repeat: no-repeat;
   display: flex;
@@ -168,7 +168,7 @@ i {
   padding-bottom: 15px;
 }
 .gift-image {
-  background-image: url('./Gift Card.jpg');
+  background-image: url('Gift Card.jpg');
   background-size: contain;
   background-repeat: no-repeat;
   display: flex;
@@ -189,7 +189,7 @@ i {
   margin-left: 40px;
 }
 .district {
-  background-image: url('./District.jpg');
+  background-image: url('District.jpg');
   background-size: cover;
   height: 15vh;
   width: 80%;
@@ -330,7 +330,7 @@ hr {
   font-size: 60px;
 }
 .ads {
-  background-image: url('./Blinkit-Success-Story-StartupTalky.jpg');
+  background-image: url('Blinkit-Success-Story-StartupTalky.jpg');
   background-size: contain;
   height: 70px;
   width: 180px;
